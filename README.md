@@ -18,4 +18,8 @@
 ###### **Citation:** Ariane Buckenmeyer, Samuel Abalde, Joseph F Ryan, Ulf Jondelius, Patterns of conservation and loss of Hox genes in xenacoelomorph lineage since divergence from last common bilaterian ancestor, Genome Biology and Evolution, 2026;, evag094, https://doi.org/10.1093/gbe/evag094
 
 #### Data availability: 
-- Available via [Zenodo](https://zenodo.org/records/19206082) 
+- Available via [Zenodo](https://zenodo.org/records/19206082)
+
+<img width="1251" height="846" alt="Screenshot 2026-12-20 at 17 00 15" src="https://github.com/user-attachments/assets/56343688-e52e-410a-a9ed-9ec5b94ab239" />
+
+
