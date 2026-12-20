@@ -8,13 +8,13 @@
 
 ###### Image: Hox and ParaHox gene evolution within Xenacoelomorpha with photos of representatives of the Xenacoelomorpha clades on their respective branches. _Xenoturbella_ is about 10 mm in length, whereas the other species shown are 0.7-1.5 mm. All photos by Ulf Jondelius.
 
-##### scripts (written by JFRyan) and commands
+##### `scripts` (written by JFRyan) and commands
 ###### • `get_upstream_downstream.py` - extracts the 20 aa N- and C-terminal sequences flanking the HD. <br>• `pad.pl` - appends randomized chars for MEME length req. <br>• `no_gaps.py` - removes gaps from aligned seqs.
 
-##### seq (60AA HOXL alignment, HOXL longorf peptide output)
+##### `seq` (60AA HOXL alignment, HOXL longorf peptide output)
 ###### • `HOXL_HD_60aa.fa`, `HOXL_full_sequences.fa`, `HOXL_motifs.fa`. <br>• `flanking_regions` - 20 aa N- and C-terminal sequences flanking HD (og and v. w/ randomized characters for MEME req.). <br>• `motifs` - HOXL motif annotations (M1-M16).
 
-##### trees (IQTREE output)
+##### `trees` (IQTREE output)
 ###### **Citation:** Ariane Buckenmeyer, Samuel Abalde, Joseph F Ryan, Ulf Jondelius, Patterns of conservation and loss of Hox genes in xenacoelomorph lineage since divergence from last common bilaterian ancestor, Genome Biology and Evolution, 2026;, evag094, https://doi.org/10.1093/gbe/evag094
 
 #### Data availability: 
