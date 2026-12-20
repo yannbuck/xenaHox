@@ -20,6 +20,8 @@
 #### Data availability: 
 - Available via [Zenodo](https://zenodo.org/records/19206082)
 
-<img width="1251" height="846" alt="Screenshot 2026-12-20 at 17 00 15" src="https://github.com/user-attachments/assets/56343688-e52e-410a-a9ed-9ec5b94ab239" />
+<img width="700" alt="FigMetazoa" src="https://github.com/user-attachments/assets/56343688-e52e-410a-a9ed-9ec5b94ab239" />
+
+###### Image: Characterization of HOX-L diversity of Xenacoelomorpha as compared to Anthozoa and Nephrozoa (under the “Nephrozoa” hypothesis). Hox (antHox, centHox, postHox), ParaHox (Cdx, Gsx, Xlox/Pdx), and extended Hox (Gbx, Evx, Mox, Mnx, Ro) gene diversity across major metazoan lineages: _N. vectensis_, Xenacoelomorpha and Protostomia (Ecdysozoa and Spiralia). Blank spaces imply absence of a gene annotation at the time of this survey. Organization of Hox, ParaHox, extended Hox genes implies only presence, not clustering or order.
 
 
